@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Learn: AI Lecture Tutor",
+  "description": "An advanced AI-powered learning platform that converts lecture slides into summaries, flashcards, audio lectures, and interactive tutor sessions with LaTeX formula support and Word export.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
